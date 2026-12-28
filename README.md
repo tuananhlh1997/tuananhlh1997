@@ -11,7 +11,6 @@ I build and run web applications that companies use every day: attendance, payro
 |:--|:--|:--|
 | **HR management system** (private) | Attendance, overtime, leave and payroll in one place, in three languages, with role-based access | PHP, SQL Server, HTMX, Alpine.js |
 | **Recruitment website** (private) | Public job listings and online applications, designed for phones first | React, TypeScript, Vite, PHP |
-| **Daily Work Report** (private) | A small app to log what was done today and plan tomorrow | React, TypeScript, Supabase |
 
 ### Tools I use
 
