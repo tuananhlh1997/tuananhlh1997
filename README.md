@@ -15,7 +15,7 @@ I build and run web applications that companies use every day: attendance, payro
 
 ### Tools I use
 
-| | |
+| Area | Tools |
 |:--|:--|
 | **Backend** | PHP, SQL Server, Supabase |
 | **Frontend** | TypeScript, React, Vite, HTMX, Alpine.js |
